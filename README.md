@@ -1,72 +1,63 @@
-# Hi 👋 I'm Soham Thakre
 
-### BTech AIML Student | AI/ML • Computer Vision • GenAI
+# Hi, I'm Soham Thakre 👋
 
-I'm an Artificial Intelligence & Machine Learning student interested in building
-practical AI systems that solve real-world problems.
+Engineering undergraduate from Nagpur, India | Class of 2028
 
-- 🤖 Exploring **Machine Learning, Deep Learning & Generative AI**
-- 👁️ Interested in **Computer Vision & Intelligent Detection Systems**
-- 🚁 Working on **UAV / Digital Twin & Edge AI** applications
-- 🧠 Exploring **NVIDIA AI & Nemotron**
-- 💻 Building projects with **Python, OpenCV, Scikit-learn & Streamlit**
-- 🚀 Interested in AI/ML internships and real-world engineering projects
+Interested in Artificial Intelligence, Machine Learning, Software Engineering and building practical solutions to real-world problems.
 
----
+## About Me
 
-## 🛠️ Tech Stack
+- Exploring AI/ML and backend engineering.
+- Building projects involving RAG, LLMs and API management.
+- Interested in scalable systems, emerging technologies and research.
+- Open to internships, collaborations and learning opportunities.
+
+## Technical Skills
 
 ### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-### AI / ML
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+### AI & Machine Learning
+![Scikit Learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-6D28D9?style=flat-square)
+![LLMs](https://img.shields.io/badge/LLMs-0F766E?style=flat-square)
 
-### Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![NVIDIA](https://img.shields.io/badge/NVIDIA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+### Backend & Development
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)
 
----
+## Featured Projects
 
-## 🚀 Featured Projects
+### [The Relay](https://github.com/sohamthakre91-ops/The-Relay)
 
-### 🚁 AeroTwin — UAV Engine Digital Twin
-Physics-informed digital twin framework for UAV engine monitoring and
-predictive maintenance.
+A RAG-based research intelligence system focused on reliable AI responses and API resource management.
 
-**Focus:** Digital Twin • Physics-Informed ML • UAV • Predictive Maintenance
+- Semantic retrieval using FAISS
+- Citation verification and unsupported-answer refusal
+- Rate limiting, token budgeting and request queuing
+- Load testing and performance evaluation
 
-### 🧠 AeroTwin-Nemotron
-AI-assisted UAV engine intelligence system exploring NVIDIA Nemotron models
-for intelligent analysis and decision support.
+### FitRelay — In Development
 
-**Focus:** Generative AI • NVIDIA Nemotron • UAV • AI Agents
+A fitness tracking and evidence retrieval application extending the reliability concepts of The Relay.
 
-### 👁️ Computer Vision & ML
-Projects involving object detection, tracking, classification and
-real-world computer vision pipelines.
+- Workout logging and progress tracking
+- Document-based evidence retrieval
+- Authentication and API usage management
 
-**Focus:** Computer Vision • OpenCV • YOLO • Machine Learning
+## Currently Exploring
 
----
+- AI Engineering and LLM Applications
+- Backend Architecture
+- System Design
+- Cloud Deployment
+- AI Reliability and Evaluation
 
-## 📊 GitHub Stats
+## Connect with Me
 
-![Soham's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sohamthakre91-ops&show_icons=true&theme=github_dark)
-
----
-
-## 📫 Connect With Me
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sohamthakre91-ops)
-
----
-
-> *Building, learning and experimenting with AI — one project at a time.*
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soham-thakre-0b9632224)
